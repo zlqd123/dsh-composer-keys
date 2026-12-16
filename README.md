@@ -4,11 +4,11 @@
   <strong>把「发送 / 换行 / 打断」分配给你顺手的键 / Send, newline & interrupt — bound to the keys you like</strong>
 </p>
 
-> **v0.1.4 · DSH 0.2.x 版**（插件页原生表单 + 浮动面板双配置面，两处都可按键录制；**已在 DSH 0.2.1-rc.2 上实机验证有效**；兼容 0.1.7 / ≤0.1.6 的设置面）
+> **v0.1.5 · 支持 Web 与 Desktop**（DSH 0.2.x / 0.3.x；插件页原生表单 + 浮动面板双配置面，两处都可按键录制；兼容 0.1.7 / ≤0.1.6 的设置面）
 
 > ⚠️ **维护状态 · Maintenance notice**：DSH 已有快捷键编辑界面（Settings → 快捷键）。若官方后续推出可自定义「发送 / 换行 / 打断」的同类功能，**本项目将停止维护**（归档，不再适配新版本 DSH）。
 >
-> 版本说明 · Version note：公共版本线延续浮动面板时代的 0.1.x 命名（上一发为 0.1.3）；**0.1.4 = 面向 DSH 0.2.x 的整代重写**（插件页原生表单 + 浮动面板双配置面、按键录制、插件页深链）。
+> 版本说明 · Version note：公共版本线延续浮动面板时代的 0.1.x 命名；**0.1.4 = 面向 DSH 0.2.x 的整代重写**（插件页原生表单 + 浮动面板双配置面、按键录制、插件页深链）；**0.1.5 = 标记 Web / Desktop 双端支持，并加入插件 logo 与多尺寸图标**。
 
 `dsh-composer-keys` 是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web 前端的输入框按键自定义插件：把 **Enter、Ctrl/Cmd+Enter、Shift+Enter 或任意自定义组合键**自由分配给「发送」「换行」「打断」三个动作，并在 DSH 原生「插件」页上提供配置表单（DSH 原生 / 微信风格方案 + 最多 3 个自定义方案的键位方案条）。
 
@@ -23,6 +23,8 @@
 | ≤ 0.1.6 | ✅ 兼容（遗留路径） | `settingsScope.bind` / `settings.register` |
 
 两个世代的差异全部在插件内部做特性检测，升级无需改配置。
+
+Web 与 Desktop 共用同一套 Web 客户端组合（Desktop 的 `desktop` profile 需单独安装本插件）。插件 logo 为 `icon.svg`，配套的多尺寸 PNG / ICO 在 `assets/`。
 
 ## 特性
 
